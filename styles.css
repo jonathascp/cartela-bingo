@@ -1,0 +1,78 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 15px;
+    background: url(https://img.freepik.com/vetores-gratis/fundo-de-pirotecnia-e-fogos-de-artificio-com-animacao-em-preto_1284-54175.jpg?semt=ais_hybrid&w=740&q=80)
+}
+
+#container>h1 {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 3em;
+    text-align: center;
+}
+
+#cartela {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 360px;
+
+}
+
+#cartela button {
+    width: 70px;
+    height: 70px;
+    font-size: 2.3em;
+    font-weight: bold;
+    border: 1px solid black;
+    text-align: center;
+    cursor: pointer;
+}
+
+#cartela> :nth-child(13) {
+    pointer-events: none;
+}
+
+.clicou {
+    background: green;
+}
+
+#fotos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+
+#fotos > img {
+    width: 100px;
+    height: 150px;
+}
+
+#fotos > :nth-child(1) {
+    width: 170px;
+}
+
+#tonha {
+    width: 100px;
+}
